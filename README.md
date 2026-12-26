@@ -8,7 +8,7 @@
 
 <div align="center">
   <a href="https://github.com/piyush359">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=3000&pause=700&color=22D3EE&center=true&vCenter=true&width=720&height=48&lines=Full+Stack+Developer+%7C+MERN+%F0%9F%92%BB;DSA+Problem+Solver+in+C%2B%2B+%26+Java+%F0%9F%A7%A9;AI+%2F+ML+Explorer+%F0%9F%A4%96;Breaking+things+until+they+work+%F0%9F%94%A7" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=3000&pause=700&color=22D3EE&center=true&vCenter=true&width=720&height=48&lines=Full+Stack+Developer+%7C+MERN+%F0%9F%92%BB;DSA+Problem+Solver+in+C%2B%2B+%26+Java+%F0%9F%A7%A9;Java+Full+Stack+in+Progress+%E2%98%95+%F0%9F%A4%96;Breaking+things+until+they+work+%F0%9F%94%A7" alt="Typing SVG" />
   </a>
 </div>
 
@@ -38,7 +38,7 @@ focus:
   - Building end-to-end products with the MERN stack
   - Grinding DSA in C++ and Java
   - Applied AI/ML with Python, TensorFlow and Pandas
-learning: [System Design, DevOps, Advanced ML]
+learning: [Java, Spring Boot, System Design, DevOps]
 ask_me_about: [React, Node.js, MongoDB, DSA, Computer Networks]
 fun_fact: "It's not a bug — it's an undocumented feature."
 ```
@@ -69,13 +69,13 @@ fun_fact: "It's not a bug — it's an undocumented feature."
   <a href="https://github.com/piyush359" target="_blank">
     <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="github" />
   </a>
-  <a href="https://leetcode.com/u/piyush359" target="_blank">
+  <a href="https://leetcode.com/u/Piyush__21/" target="_blank">
     <img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="leetcode" />
   </a>
-  <a href="https://codeforces.com/profile/piyush359" target="_blank">
+  <a href="https://codeforces.com/profile/piyush_211" target="_blank">
     <img src="https://img.shields.io/badge/Codeforces-1F8ACB?style=for-the-badge&logo=codeforces&logoColor=white" alt="codeforces" />
   </a>
-  <a href="https://www.geeksforgeeks.org/user/piyush359" target="_blank">
+  <a href="https://www.geeksforgeeks.org/profile/piyushkumssc0?tab=activity" target="_blank">
     <img src="https://img.shields.io/badge/GeeksforGeeks-2F8D46?style=for-the-badge&logo=geeksforgeeks&logoColor=white" alt="gfg" />
   </a>
   <a href="https://x.com/piyush359" target="_blank">
@@ -162,17 +162,34 @@ fun_fact: "It's not a bug — it's an undocumented feature."
                   DSA CONTRIBUTION CALENDARS
      ════════════════════════════════════════════════════════════ -->
 
-### <img src="https://media.giphy.com/media/iY8CRBdQXODJSCERIr/giphy.gif" width="26"> &nbsp;DSA Contribution Calendars (LeetCode, Codeforces & GFG)
+### <img src="https://media.giphy.com/media/iY8CRBdQXODJSCERIr/giphy.gif" width="26"> &nbsp;DSA Arena — Live Problem Counts
 
 <div align="center">
-  <a href="https://leetcode.com/u/piyush359" target="_blank">
-    <img src="https://leetcard.jacoblin.cool/piyush359?theme=dark&ext=activity" alt="LeetCode Activity Card" />
+
+| Platform | Handle | Problems Solved | Highlights |
+|---|---|---|---|
+| <img src="https://img.shields.io/badge/LeetCode-FFA116?style=flat-square&logo=leetcode&logoColor=black" /> | [Piyush__21](https://leetcode.com/u/Piyush__21/) | **141** | C++ • 100 Days Badge 2026 • Arrays ×80, Math ×31, Binary Search ×24 |
+| <img src="https://img.shields.io/badge/GeeksforGeeks-2F8D46?style=flat-square&logo=geeksforgeeks&logoColor=white" /> | [piyushkumssc0](https://www.geeksforgeeks.org/profile/piyushkumssc0?tab=activity) | **13** | 12 active days and climbing |
+| <img src="https://img.shields.io/badge/Codeforces-1F8ACB?style=flat-square&logo=codeforces&logoColor=white" /> | [piyush_211](https://codeforces.com/profile/piyush_211) | **3** | Unrated — first contest loading… |
+
+<img src="https://img.shields.io/badge/Total%20DSA%20Problems-157%2B-22D3EE?style=for-the-badge&labelColor=0F2027" alt="total dsa" />
+<img src="https://img.shields.io/badge/Current%20Quest-Java%20Full%20Stack%20%28Spring%20Boot%20%2B%20React%29-ED8B00?style=for-the-badge&labelColor=0F2027&logo=openjdk&logoColor=white" alt="java quest" />
+
+</div>
+
+<br />
+
+### Contribution Calendars
+
+<div align="center">
+  <a href="https://leetcode.com/u/Piyush__21/" target="_blank">
+    <img src="https://leetcard.jacoblin.cool/Piyush__21?theme=dark&ext=activity" alt="LeetCode Activity Card" />
   </a>
 </div>
 
 <div align="center">
-  <img width="49%" src="https://codeforces-readme-stats.vercel.app/api/card?handle=piyush359&theme=tokyonight" alt="Codeforces Stats" />
-  <img width="49%" src="https://gfgstatscard.vercel.app/api?username=piyush359&theme=tokyonight" alt="GeeksforGeeks Stats" />
+  <img width="49%" src="https://codeforces-readme-stats.vercel.app/api/card?handle=piyush_211&theme=tokyonight" alt="Codeforces Stats" />
+  <img width="49%" src="https://gfgstatscard.vercel.app/api?username=piyushkumssc0&theme=tokyonight" alt="GeeksforGeeks Stats" />
 </div>
 
 <br />
@@ -222,11 +239,20 @@ fun_fact: "It's not a bug — it's an undocumented feature."
 ## <img src="https://media.giphy.com/media/W5eoZHPpUx9sYFOdclL/giphy.gif" width="28"> &nbsp;Featured Projects
 
 <div align="center">
-  <a href="https://github.com/piyush359?tab=repositories&sort=stargazers">
-    <img width="49%" src="https://github-readme-stats.shion.dev/api/pin/?username=piyush359&repo=REPO_NAME_1&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=22D3EE&icon_color=22D3EE&text_color=C9D1D9" alt="repo 1" />
+  <a href="https://github.com/piyush359/Mediconnect">
+    <img width="49%" src="https://github-readme-stats.shion.dev/api/pin/?username=piyush359&repo=Mediconnect&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=22D3EE&icon_color=22D3EE&text_color=C9D1D9" alt="repo 1" />
   </a>
-  <a href="https://github.com/piyush359?tab=repositories&sort=stargazers">
-    <img width="49%" src="https://github-readme-stats.shion.dev/api/pin/?username=piyush359&repo=REPO_NAME_2&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=22D3EE&icon_color=22D3EE&text_color=C9D1D9" alt="repo 2" />
+  <a href="https://github.com/piyush359/Log_Merger">
+    <img width="49%" src="https://github-readme-stats.shion.dev/api/pin/?username=piyush359&repo=Log_Merger&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=22D3EE&icon_color=22D3EE&text_color=C9D1D9" alt="repo 2" />
+  </a>
+</div>
+
+<div align="center">
+  <a href="https://github.com/piyush359/DSA_Github">
+    <img width="49%" src="https://github-readme-stats.shion.dev/api/pin/?username=piyush359&repo=DSA_Github&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=22D3EE&icon_color=22D3EE&text_color=C9D1D9" alt="DSA repo" />
+  </a>
+  <a href="https://github.com/piyush359/My_Portfolio">
+    <img width="49%" src="https://github-readme-stats.shion.dev/api/pin/?username=piyush359&repo=My_Portfolio&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=22D3EE&icon_color=22D3EE&text_color=C9D1D9" alt="portfolio repo" />
   </a>
 </div>
 
